@@ -52,12 +52,12 @@ prompt 模式、loop、eval 資源。
 
 | | |
 |---|---|
-| Curated entries / 策展條目 | **447** across 6 domains / 6 大領域 |
-| Unique source URLs / 不重複來源連結 | **703** — incl. 51 arXiv papers and 199 GitHub repositories / 含 51 篇 arXiv 論文、199 個 GitHub repo |
+| Curated entries / 策展條目 | **448** across 6 domains / 6 大領域 |
+| Unique source URLs / 不重複來源連結 | **705** — incl. 51 arXiv papers and 199 GitHub repositories / 含 51 篇 arXiv 論文、199 個 GitHub repo |
 | Role guides / 角色指南 | **8** roles — PM · QA · DEV/RD · SRE · Platform · ERP · Data · EM/CTO |
 | AI companies / AI 公司 | **14** — Anthropic · OpenAI · Google · xAI · Mistral · Qwen · z.ai · DeepSeek +6 |
 | Mermaid blocks validated / 受驗證 Mermaid 圖 | **16** |
-| Entry verification dates / 條目驗證日期 | 2026-11-08 to 2026-11-09; links are also rechecked by weekly CI / 連結另由每週 CI 複驗 |
+| Entry verification dates / 條目驗證日期 | 2026-11-08 to 2026-11-10; links are also rechecked by weekly CI / 連結另由每週 CI 複驗 |
 
 ## Start here / 快速上手
 
