@@ -490,7 +490,7 @@ Google/DeepMind 的特色是「評估方法論」與工程文化文件最完整�
 - **一句話**: Official function-calling guide (JSON schema tools, tool-call loop, tool choice, up to 350 tools per request) and the tools overview contrasting server-side built-ins (web search, X search, code interpreter) with custom functions.
 - **一句話（繁中）**: 官方 function calling 指南（JSON schema、tool_call 迴圈、tool choice、每請求最多 350 tools）與工具總覽（內建 Web/X Search、Code Interpreter vs 自訂函式）。
 - **對 tech leader 的價值**: tool 設計紀律的實例——native tool calling 優於自製 XML 格式；介面標準化是 agent 可維護性的前提。
-- **來源 Sources**: [Function Calling](https://docs.x.ai/developers/tools/function-calling) · [Tools Overview](https://docs.x.ai/developers/tools/overview) — 官方 (n/A)
+- **來源 Sources**: [Function Calling](https://docs.x.ai/developers/tools/function-calling) · [Tools Overview](https://docs.x.ai/developers/tools/overview) — 官方 (n/a)
 - **適用角色**: DEV / RD
 
 ### Models & Pricing (Alias Strategy) | Model Governance

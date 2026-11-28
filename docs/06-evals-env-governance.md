@@ -2,7 +2,7 @@
 
 > 幫助 tech leader、工程師、PM、QA、RD、SRE、Platform 快速找到 AI evals、環境設定、可觀測性與合規治理的可用資源：從 eval 框架、agent benchmark、方法論一路到 secrets 管理與 AI 法規。
 > For tech leaders, engineers, PMs, QA, RD, SRE and platform folks: a one-stop map of AI evals, env/config, observability and governance — frameworks, agent benchmarks, methodologies, secrets management and AI regulation.
-> 每條皆附真實可點的官方來源；開源專案標註 SPDX licence；benchmark 附論文與 repo 連結。 All entries link to real, verified sources; open-source projects carry SPDX license IDs; benchmarks include paper and repo links.
+> 每條皆附真實可點的官方來源；開源專案標註 SPDX license；benchmark 附論文與 repo 連結。 All entries link to real, verified sources; open-source projects carry SPDX license IDs; benchmarks include paper and repo links.
 
 > Part of [Awesome Tech Leadership](../README.md) · [README (EN)](../README.md) · [繁體中文](../README.zh-TW.md)
 
@@ -469,7 +469,7 @@ flowchart LR
 - **適用角色**: Platform / EM / PM
 - **來源 Sources**: [spdx.dev](https://spdx.dev/) — SPDX 標準官網；[choosealicense.com](https://choosealicense.com/) — GitHub 官方授權選擇指引
 - **怎麼開始用 / 範例**: 收錄任何開源元件前記錄 SPDX ID（如 `MIT`、`Apache-2.0`、`BUSL-1.1`、`AGPL-3.0`、`Elastic-2.0`）進依賴清單（SBOM），並確認商用/轉售限制
-- **注意事項 / 陷阱**: 「開源」不等於「可商用轉售」——BUSL、SSPL、AGPL、ELv2、CC BY-NC 都有使用限制；GitHub 的 licence 偵測常回 `NOASSERTION`（混合授權），要人工讀 LICENSE 本文
+- **注意事項 / 陷阱**: 「開源」不等於「可商用轉售」——BUSL、SSPL、AGPL、ELv2、CC BY-NC 都有使用限制；GitHub 的 license 偵測常回 `NOASSERTION`（混合授權），要人工讀 LICENSE 本文
 
 ## 安全
 

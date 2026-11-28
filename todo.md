@@ -9,9 +9,9 @@
 - [ ] **重試研究階段剔除的 UNVERIFIED 項目**（找到官方來源就收錄，找不到維持不收）：
   - [ ] DataOps Manifesto — 原 URL 連線失敗，找官網或作者正式發布頁
   - [ ] IDP Maturity Model — 同上
-  - [ ] Amazon Working Backwards — 尋找 AWS 官方文件/官方白皮書
+  - [ ] Amazon Working Backwards — 已收錄原書與作者官方網站；若要補 AWS 官方文件/白皮書可再查
   - [ ] SAP clean core / Fit-to-Standard — help.sap.com 文件當時無法驗證，重試並確認直鏈
-  - [ ] QwQ-32B / DeepSeek-V4.1-Flash 等第三方 arXiv ID — 以官方 model card 的論文連結為準
+  - [ ] QwQ-32B / DeepSeek-V4.1-Flash 等第三方 arXiv ID — QwQ-32B 與 DeepSeek-V4 已在 docs/04 收錄；其餘型號以官方 model card 的論文連結為準
 - [ ] **xAI 工程分享追蹤** — 目前無 engineering blog、無論文（docs/04 已誠實標註）；每季複查 x.ai 官方發布管道
 - [ ] **Star 快照更新** — docs/02 的 stars 是 2026-11-08 快照；建立自動更新（見 feature-plan v0.5）或手動每季刷新一次 `last_verified`
 - [ ] **403 bot 牆站台人工複驗** — openai.com / sap.com / netsuite.com / perplexity.ai / oreilly.com / acm.org / iso.org / npmjs.com 的連結 CI 視為通過（403=bot 牆），每季用瀏覽器人工抽點確認頁面仍存在

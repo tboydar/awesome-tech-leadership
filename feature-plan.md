@@ -21,8 +21,8 @@ timeline
 
 **目標**：讓「快速找到可用的 prompt/skill」從清單變成可直接複製的資產。
 
-- **Prompt 範例庫獨立化** — 把 docs/05 內的 21 個原創 prompt 遷到 `prompts/<role>/<name>.md`，每個附：用途、適用模型、變數說明、輸出範例
-- **角色 cheat sheet** — 每個角色（PM/QA/DEV/RD/SRE/Platform/ERP/Data/EM）一頁紙：我的痛點 → 第一週做什麼 → 三個必收藏連結
+- **Prompt 範例庫獨立化** — 把 docs/05 內的 23 個原創 prompt 遷到 `prompts/<role>/<name>.md`，每個附：用途、適用模型、變數說明、輸出範例
+- **角色 cheat sheet** — 每個角色（PM、QA、DEV/RD、SRE、Platform、ERP、Data、EM）一頁紙：我的痛點 → 第一週做什麼 → 三個必收藏連結
 - **方法論「怎麼開始」擴寫** — docs/01 每條已有入門實踐，抽 10 個高頻方法論寫 30 分鐘可完成的 first exercise
 
 驗收標準：`prompts/` 至少 20 個可直接複製的 prompt；8 張角色 cheat sheet 全數完成。

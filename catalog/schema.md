@@ -37,6 +37,7 @@ HTML comment carrying machine-readable metadata:
 ```json
 {
   "generated_at": "2026-11-08T00:00:00Z",
+  "entry_count": 1,
   "entries": [
     {
       "id": "methodologies/tdd",
@@ -53,6 +54,21 @@ HTML comment carrying machine-readable metadata:
   ]
 }
 ```
+
+Generated fields / 產生欄位：
+
+| Field | 說明 |
+|---|---|
+| `generated_at` | UTC generation timestamp / 產生時間（UTC） |
+| `entry_count` | Number of entries in `entries` / 條目總數 |
+| `id` | Stable `<category>/<slug>` identifier from entry metadata / 穩定條目 ID |
+| `title` / `title_short` | Text before and after the heading `|` separator / 標題與短名 |
+| `type` / `roles` / `tags` / `license` / `last_verified` | Copied from entry metadata / 由條目中繼資料帶入 |
+| `source_file` | Markdown file containing the entry / 條目所在 Markdown 檔 |
+| `urls` | Unique HTTP(S) source URLs found in the entry body, sorted / 條目內去重排序後的來源連結 |
+
+`generated_at` is informational; `--check` compares the generated content while ignoring timestamp-only differences.
+`generated_at` 僅供參考；`--check` 比對產生內容時會忽略只有時間戳不同的情況。
 
 ## Freshness rule / 保鮮規則
 

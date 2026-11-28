@@ -34,7 +34,7 @@ Thank you for helping tech leaders find trustworthy resources faster.
 <!-- entry:id=<category>/<slug> type=<method|skill|mcp|prompt|loop|tool|platform|paper|guide|policy|benchmark> roles=<PM,QA,DEV,RD,SRE,PLATFORM,ERP,EM,DATA,ALL> tags=<tag1,tag2> license=<SPDX|n/a|proprietary> last_verified=YYYY-MM-DD -->
 - **一句話**: <one-line English definition>
 - **一句話（繁中）**: <正體中文一句話定義>
-- **適用角色**: PM / QA / DEV / RD / SRE / Platform / ERP
+- **適用角色**: PM / QA / DEV / RD / SRE / Platform / ERP / EM / Data / ALL
 - **來源 Sources**: [Title](URL) — 官方 / 書籍 / 社群 (license)
 - **注意事項**: <optional caveats>
 ```
@@ -59,15 +59,24 @@ flowchart TD
 
 ## Local checks / 本地檢查
 
+Requirements: Python 3 (the scripts use only the standard library). Optional full Mermaid render validation requires Node.js and `mermaid-cli` (`npm i -g @mermaid-js/mermaid-cli`).
+需求：Python 3（腳本只使用標準函式庫）。若要完整驗證 Mermaid 渲染，另需 Node.js 與 `mermaid-cli`（`npm i -g @mermaid-js/mermaid-cli`）。
+
 ```bash
+# run the catalog unit tests / 執行索引產生器單元測試
+python3 scripts/test_build_catalog.py
+
 # regenerate the machine-readable catalog / 重新產生機器可讀索引
 python3 scripts/build_catalog.py
 
 # verify metadata completeness + index freshness / 驗證中繼資料與索引
 python3 scripts/build_catalog.py --check
 
-# verify all Mermaid blocks render / 驗證所有 Mermaid 圖語法
+# statically validate Mermaid block structure / 靜態驗證 Mermaid 圖基本結構
 python3 scripts/check_mermaid.py
+
+# optional: render every Mermaid block with mmdc / 選用：以 mmdc 實際渲染所有 Mermaid 圖
+python3 scripts/check_mermaid.py --render
 ```
 
 ## Staleness / 保鮮

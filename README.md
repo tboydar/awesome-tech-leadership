@@ -1,7 +1,7 @@
 # Awesome Tech Leadership
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Links](https://img.shields.io/badge/links-weekly%20verified-brightgreen)](.github/workflows/weekly-link-check.yml)
+[![Links](https://github.com/tboydar/awesome-tech-leadership/actions/workflows/weekly-link-check.yml/badge.svg)](https://github.com/tboydar/awesome-tech-leadership/actions/workflows/weekly-link-check.yml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Language](https://img.shields.io/badge/docs-EN%20%7C%20繁體中文-blue)](README.zh-TW.md)
 
@@ -37,18 +37,27 @@ prompt 模式、loop、eval 資源。
 | **SRE / DevOps** | Incident AI, observability, chaos engineering, DORA measurement |
 | **Platform Eng** | IDP & golden paths, GitOps, IaC with AI assists |
 | **ERP** | SAP/Odoo/Dynamics/NetSuite AI assists, legacy-modernization patterns |
+| **Data / ML** | Data pipelines, data quality, feature stores, MLOps/LLMOps |
 | **EM / Tech Lead / CTO** | AI adoption strategy, team topology, compliance (EU AI Act, NIST) |
+
+## Highlights / 功能亮點
+
+- **Two leadership maps in one place / 雙軌知識地圖** — classic engineering methodology and the current AI-agent ecosystem are cross-referenced instead of isolated.
+- **Structured entries / 條目結構化** — every entry carries bilingual one-liners, role metadata, license, source URLs, and a `last_verified` date.
+- **Machine-readable catalog / 機器可讀索引** — `catalog/index.json` is generated from the docs for search, tooling, and downstream automation.
+- **Freshness is enforced / 保鮮自動化** — CI checks metadata, catalog sync, Mermaid rendering, and links; stale entries are surfaced for review.
+- **Role-first navigation / 角色導向** — PM, QA, DEV/RD, SRE, Platform, ERP, Data, and EM/CTO sections connect methods to concrete work.
 
 ## By the numbers / 數據一覽
 
 | | |
 |---|---|
 | Curated entries / 策展條目 | **447** across 6 domains / 6 大領域 |
-| Verified source URLs / 驗證來源 | **736** — incl. 51 arXiv papers, 226 GitHub repos |
+| Unique source URLs / 不重複來源連結 | **703** — incl. 51 arXiv papers and 199 GitHub repositories / 含 51 篇 arXiv 論文、199 個 GitHub repo |
 | Role guides / 角色指南 | **8** roles — PM · QA · DEV/RD · SRE · Platform · ERP · Data · EM/CTO |
 | AI companies / AI 公司 | **14** — Anthropic · OpenAI · Google · xAI · Mistral · Qwen · z.ai · DeepSeek +6 |
-| Mermaid diagrams / 圖表 | **15** |
-| Last verified / 最後驗證 | 2026-11-09 (all links HTTP-checked / 全部連結 HTTP 實測) |
+| Mermaid blocks validated / 受驗證 Mermaid 圖 | **16** |
+| Entry verification dates / 條目驗證日期 | 2026-11-08 to 2026-11-09; links are also rechecked by weekly CI / 連結另由每週 CI 複驗 |
 
 ## Start here / 快速上手
 
@@ -60,8 +69,56 @@ prompt 模式、loop、eval 資源。
 | Read official AI-company engineering insights | [docs/04-ai-companies.md](docs/04-ai-companies.md) |
 | Get role-based tool & method recommendations | [docs/05-roles.md](docs/05-roles.md) |
 | Set up evals, observability & governance | [docs/06-evals-env-governance.md](docs/06-evals-env-governance.md) |
+| Look up shared terminology | [docs/glossary.md](docs/glossary.md) |
 | Browse the machine-readable index (JSON) | [catalog/index.json](catalog/index.json) |
 | Contribute or fix a dead link | [CONTRIBUTING.md](CONTRIBUTING.md) |
+
+## Installation & usage / 安裝與使用
+
+For readers, there is nothing to install: open the chapter you need under `docs/`, or query `catalog/index.json` if you are building tooling. 讀者不需要安裝任何東西；直接開啟 `docs/` 內的章節，或用 `catalog/index.json` 建自己的搜尋與工具。
+
+For local maintenance / 本地維護：
+
+```bash
+git clone https://github.com/tboydar/awesome-tech-leadership.git
+cd awesome-tech-leadership
+python3 scripts/test_build_catalog.py
+python3 scripts/build_catalog.py --check
+python3 scripts/check_mermaid.py
+```
+
+The scripts use only the Python 3 standard library. Full Mermaid render validation additionally requires Node.js and `mermaid-cli` (`npm i -g @mermaid-js/mermaid-cli`); run it with `python3 scripts/check_mermaid.py --render`.
+腳本只依賴 Python 3 標準函式庫；完整 Mermaid 渲染驗證另需 Node.js 與 `mermaid-cli`（`npm i -g @mermaid-js/mermaid-cli`），再執行 `python3 scripts/check_mermaid.py --render`。
+
+## Project structure / 專案結構
+
+```text
+.
+├── docs/                  # six curated chapters + glossary / 六篇策展章節與術語表
+├── catalog/               # generated index + schema docs / 產生的索引與格式說明
+├── scripts/               # catalog builder, tests, Mermaid checks / 索引產生器、測試、Mermaid 檢查
+├── .github/               # CI workflows and issue/PR templates / CI 與 issue、PR 範本
+├── README.md              # English README / 英文 README
+├── README.zh-TW.md        # Traditional Chinese README / 繁體中文 README
+├── LICENSE                # MIT license + third-party content note / MIT 授權與第三方內容說明
+├── CONTRIBUTING.md        # curation rules and update flow / 策展規則與更新流程
+├── feature-plan.md        # roadmap / 路線圖
+└── todo.md                # maintainer task list / 維護待辦
+```
+
+## FAQ / 常見問題
+
+**Is this a package or an app? / 這是套件或應用程式嗎？**  
+No. It is a curated knowledge base plus a generated machine-readable catalog. 不是；本 repo 是策展知識庫，外加自動生成的機器可讀索引。
+
+**Can I reuse the prompt examples? / 可以重用 prompt 範例嗎？**  
+Yes. Prompt examples marked as original in `docs/05-roles.md` are safe to adapt into your own team skills; linked third-party content remains governed by its own license. 可以；`docs/05-roles.md` 中標示原創的 prompt 可改寫成團隊自己的 skill，第三方連結內容仍依其原授權。
+
+**Are star counts live? / star 數是即時的嗎？**  
+No. Star counts in the entries are snapshots from their verification date, not live metrics. 不是；條目中的 star 數是驗證當日快照，不是即時數據。
+
+**How do I report a dead link? / 如何回報失效連結？**  
+Use the broken-link issue template or send a PR with a replacement source and an updated `last_verified` date. 請用 broken-link issue 範本回報，或直接 PR 附上替代來源並更新 `last_verified` 日期。
 
 ## Map / 內容地圖
 
@@ -113,6 +170,7 @@ flowchart LR
     SRE[SRE / DevOps] --> R
     PLAT[Platform Eng] --> R
     ERP[ERP Eng] --> R
+    DATA[Data / ML] --> R
     EM[EM / CTO] --> R
     R --> M["docs/01 Methodologies"]
     R --> S["docs/02 Agent Skills"]

@@ -75,7 +75,7 @@ English terminology ↔ 繁體中文 — the vocabulary used across this repo.
 | Reasoning Model | 推理模型 | A model trained to think longer before answering. 訓練為先思考再回答的模型。 |
 | AI Eval / Benchmark | AI 評估／基準 | Measured quality of models or agents. 對模型或代理的量化品質衡量。 |
 | Golden Dataset | 黃金資料集 | Curated expected inputs/outputs for regression. 用於迴歸測試的精選輸入輸出集。 |
-| Observability (Observability/OTel) | 可觀測性 | Traces, metrics, logs for AI runs. AI 執行的追蹤、指標、日誌。 |
+| Observability / OTel | 可觀測性 | Traces, metrics, logs for AI runs. AI 執行的追蹤、指標、日誌。 |
 | LLMOps | LLMOps | Ops practices for LLM systems in production. LLM 系統上線維運實踐。 |
 | AI Governance | AI 治理 | Policies and controls for compliant AI use. 合規 AI 使用的政策與控制。 |
 | EU AI Act | 歐盟 AI 法案 | Risk-tiered regulation for AI systems in the EU. 歐盟風險分級 AI 法規。 |
