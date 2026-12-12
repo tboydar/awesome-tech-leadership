@@ -340,12 +340,12 @@ sequenceDiagram
 - **注意事項 / 陷阱**: Gemini 各版本（Flash / Pro）行為差異大，評估時記下模型版本。
 
 ### Open-Weight Model Prompt Guides | Mistral / DeepSeek / Qwen
-<!-- entry:id=prompts/open-weight-guides type=guide roles=DEV,RD,PM,QA tags=prompting,guide,open-weights license=MIT last_verified=2026-11-08 -->
+<!-- entry:id=prompts/open-weight-guides type=guide roles=DEV,RD,PM,QA tags=prompting,guide,open-weights license=MIT last_verified=2026-12-13 -->
 - **一句話**: Official prompting resources from open-weight model vendors — Mistral, DeepSeek and Qwen.
 - **一句話（繁中）**: 開源權重模型官方的 prompt 指引：Mistral、DeepSeek、Qwen（含 thinking / non-thinking 模式說明）。
 - **適用角色**: DEV、RD、PM、QA
-- **來源 Sources**: [Mistral Completion 文件](https://docs.mistral.ai/capabilities/completion/) — 官方、[mistralai/cookbook](https://github.com/mistralai/cookbook) — 官方 (MIT, 2.4k stars)、[DeepSeek Prompt Examples](https://api-docs.deepseek.com/prompt-examples) — 官方、[DeepSeek Prompt Library](https://platform.deepseek.com/prompt-library) — 官方、[QwenLM/Qwen3](https://github.com/QwenLM/Qwen3) — 官方 (license 未明確標示, 27.7k stars)、[Alibaba Model Studio — Prompt engineering](https://www.alibabacloud.com/help/en/model-studio/prompt-engineering) — 官方
-- **怎麼開始用 / 範例**: 自架模型（Ollama / vLLM）場景先讀 Qwen3 的 thinking / non-thinking 模式說明，再用 DeepSeek prompt library 挑同類任務抄結構。
+- **來源 Sources**: [Mistral Completion 文件](https://docs.mistral.ai/capabilities/completion/) — 官方、[mistralai/cookbook](https://github.com/mistralai/cookbook) — 官方 (MIT, 2.4k stars)、[DeepSeek JSON Output 提示範例](https://api-docs.deepseek.com/guides/json_mode/) — 官方、[DeepSeek Thinking Mode](https://api-docs.deepseek.com/guides/thinking_mode/) — 官方、[QwenLM/Qwen3](https://github.com/QwenLM/Qwen3) — 官方 (license 未明確標示, 27.7k stars)、[Alibaba Model Studio — Prompt engineering](https://www.alibabacloud.com/help/en/model-studio/prompt-engineering-guide) — 官方
+- **怎麼開始用 / 範例**: 自架模型（Ollama / vLLM）場景先讀 Qwen3 的 thinking / non-thinking 模式說明，再參照 DeepSeek JSON Output 範例，在提示中列出預期欄位與一筆範例，確認回傳的 JSON 符合需求。
 - **注意事項 / 陷阱**: Mistral 無獨立 prompting guide 專頁，以 Completion 文件與 cookbook 為準；各家 system prompt、chat template 支援不同。
 
 ### Few-shot ICL & Meta-prompting | Few-shot

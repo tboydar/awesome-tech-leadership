@@ -245,11 +245,11 @@ flowchart TB
 - **來源 Sources**: [Manifesto for Agile Software Development](https://agilemanifesto.org/) — 官方; [Principles behind the Agile Manifesto](https://agilemanifesto.org/principles.html) — 官方
 
 ### Scrum | Scrum
-<!-- entry:id=methodologies/scrum type=method roles=PM,QA,DEV,RD,ERP,EM tags=scrum,agile,framework license=n/a last_verified=2026-11-08 -->
+<!-- entry:id=methodologies/scrum type=method roles=PM,QA,DEV,RD,ERP,EM tags=scrum,agile,framework license=n/a last_verified=2026-12-13 -->
 - **一句話**: An iterative framework with fixed-length Sprints, three accountabilities, and five events to deliver a "Done" increment.
 - **一句話（繁中）**: 以固定長度 Sprint 迭代交付「完成」增量的框架，含三種角色職責與五個事件。
 - **適用角色**: PM、QA、DEV、RD、ERP、EM
-- **來源 Sources**: [The Scrum Guide](https://thescrumguide.org/) — 官方; [Agile Alliance — Scrum](https://agilealliance.org/glossary/scrum/) — 官方
+- **來源 Sources**: [The Scrum Guide（2020）](https://scrumguides.org/scrum-guide.html) — 官方; [Agile Alliance — Scrum](https://agilealliance.org/glossary/scrum/) — 官方
 
 ### Kanban | Kanban
 <!-- entry:id=methodologies/kanban type=method roles=PM,QA,DEV,RD,SRE,PLATFORM,ERP,EM tags=kanban,flow,wip license=n/a last_verified=2026-11-08 -->
@@ -266,11 +266,11 @@ flowchart TB
 - **來源 Sources**: [SAFe — Scaled Agile Framework](https://scaledagileframework.com/) — 官方
 
 ### Lean Software Development | Lean
-<!-- entry:id=methodologies/lean-software-development type=method roles=PM,RD,DEV,SRE,PLATFORM,ERP,EM tags=lean,waste,value-stream license=n/a last_verified=2026-11-08 -->
+<!-- entry:id=methodologies/lean-software-development type=method roles=PM,RD,DEV,SRE,PLATFORM,ERP,EM tags=lean,waste,value-stream license=n/a last_verified=2026-12-13 -->
 - **一句話**: Eliminate waste, amplify learning, decide late/deliver fast, empower the team, build integrity in, and see the whole.
 - **一句話（繁中）**: 消除浪費、強化學習、延後決策/快速交付、賦能團隊、內建品質、綜觀全局。
 - **適用角色**: PM、RD、DEV、SRE、PLATFORM、ERP、EM
-- **來源 Sources**: [Lean Software Development（Poppendieck）](https://leansoftwaredevelopment.com/) — 官方; [Lean Software Development: An Agile Toolkit — Poppendieck](https://www.informit.com/store/lean-software-development-an-agile-toolkit-9780321627346) — 書籍（原著）; [The Lean Startup — Eric Ries](https://theleanstartup.com/) — 書籍（衍生）
+- **來源 Sources**: [Lean Software Development（出版社試讀 PDF）](https://www.informit.com/content/images/9780321150783/samplepages/0321150783.pdf) — 官方; [Lean Software Development: An Agile Toolkit — Poppendieck](https://www.informit.com/store/lean-software-development-an-agile-toolkit-9780321150783) — 書籍（原著）; [The Lean Startup — Eric Ries（出版社書頁）](https://www.penguinrandomhouse.com/books/210088/the-lean-startup-by-eric-ries/) — 書籍（衍生）
 
 ### Extreme Programming | XP
 <!-- entry:id=methodologies/extreme-programming type=method roles=DEV,RD,QA,EM tags=xp,engineering-practices,tdd license=n/a last_verified=2026-11-08 -->

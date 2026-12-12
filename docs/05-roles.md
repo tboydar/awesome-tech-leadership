@@ -1223,10 +1223,10 @@ flowchart LR
 **政策與治理 Policy & Governance**
 
 ### EU AI Act | 歐盟人工智慧法規
-<!-- entry:id=roles/eu-ai-act type=policy roles=EM tags=ai-governance,compliance,regulation license=n/a last_verified=2026-11-08 -->
+<!-- entry:id=roles/eu-ai-act type=policy roles=EM tags=ai-governance,compliance,regulation license=n/a last_verified=2026-12-13 -->
 - **一句話**: The EU's risk-based AI regulation establishing obligations for AI system providers and deployers.
 - **一句話（繁中）**: 歐盟基於風險分級的 AI 法規，對 AI 系統提供者與部署者設定義務。
-- **來源 Sources**: [EUR-Lex 官方文本](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — 官方法規
+- **來源 Sources**: [歐盟執委會 AI Act Explorer](https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer) — 依章節、條文與附錄查詢
 - **定價模式**: 免費
 
 ### NIST AI Risk Management Framework | NIST AI RMF

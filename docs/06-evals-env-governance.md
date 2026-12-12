@@ -398,11 +398,11 @@ flowchart LR
 - **注意事項 / 陷阱**: BUSL 授權限制「提供作為託管服務」的商用場景，評估是否觸及；Vault 本身的 unseal、HA、備援是不小的維運成本
 
 ### SOPS | SOPS
-<!-- entry:id=ops/sops type=tool roles=PLATFORM,SRE,DEV tags=secrets,gitops,encryption license=MPL-2.0 last_verified=2026-11-08 -->
+<!-- entry:id=ops/sops type=tool roles=PLATFORM,SRE,DEV tags=secrets,gitops,encryption license=MPL-2.0 last_verified=2026-12-13 -->
 - **一句話**: Encrypts values (not files) in YAML/JSON/ENV files so encrypted configs can live safely in git.
 - **一句話（繁中）**: 只加密檔案內「值」的密文工具，讓設定檔加密後可以安全放進 git。
 - **適用角色**: Platform / SRE / DEV
-- **來源 Sources**: [getsops/sops](https://github.com/getsops/sops) — 開源（MPL-2.0）；[getsops.com](https://getsops.com/)
+- **來源 Sources**: [getsops/sops](https://github.com/getsops/sops) — 開源（MPL-2.0）；[SOPS 官方文件](https://getsops.io/docs/)
 - **怎麼開始用 / 範例**: `sops --encrypt --age age1... secrets.yaml > secrets.enc.yaml`；`.sops.yaml` 設定 creation_rules 指定金鑰
 - **注意事項 / 陷阱**: 加密檔可 review diff（key 可見、value 密文），但 metadata（key 名）會外洩；金鑰輪換要規劃；CI 內要安全注入解密金鑰
 
@@ -418,11 +418,11 @@ flowchart LR
 ## 合規 / 治理
 
 ### EU AI Act | EU AI Act
-<!-- entry:id=governance/eu-ai-act type=policy roles=PM,EM,ALL tags=ai-act,regulation,eu license=n/a last_verified=2026-11-08 -->
+<!-- entry:id=governance/eu-ai-act type=policy roles=PM,EM,ALL tags=ai-act,regulation,eu license=n/a last_verified=2026-12-13 -->
 - **一句話**: The EU's risk-based AI regulation (Regulation (EU) 2024/1689) with obligations for providers and deployers of AI systems.
 - **一句話（繁中）**: 歐盟以風險為基礎的 AI 法規（Regulation (EU) 2024/1689），對 AI 系統提供者與部署者課予義務。
 - **適用角色**: PM / EM / ALL（跨角色合規議題）
-- **來源 Sources**: [EUR-Lex：CELEX:32024R1689](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689)、[ELI 版本](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — 官方法規原文
+- **來源 Sources**: [歐盟執委會 AI Act 政策說明](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)、[AI Act Explorer 條文查詢](https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer) — 原始法規識別碼為 `CELEX:32024R1689`
 - **怎麼開始用 / 範例**: 先做 AI 系統盤點並依風險分級（不可接受/高風險/有限風險/最小風險），確認自己是 provider 還是 deployer，再對照義務清單
 - **注意事項 / 陷阱**: 罰則按全球營業額比例計；各章義務生效時程不同需追蹤官方公告；訓練資料治理、記錄保存（logging）與人工監督是技術團隊直接相關的項目
 
@@ -445,11 +445,11 @@ flowchart LR
 - **注意事項 / 陷阱**: 標準本體需購買；可與 ISO/IEC 23894（AI 風險管理）、ISO/IEC 42005（AI 影響評估）搭配使用
 
 ### Taiwan AI Basic Act & Guidelines | 台灣 AI 法規
-<!-- entry:id=governance/taiwan-ai-basic-act type=policy roles=PM,EM,ALL tags=regulation,taiwan,governance license=n/a last_verified=2026-11-08 -->
+<!-- entry:id=governance/taiwan-ai-basic-act type=policy roles=PM,EM,ALL tags=regulation,taiwan,governance license=n/a last_verified=2026-12-13 -->
 - **一句話**: Taiwan's AI Basic Act (promulgated 2026-01-14) plus the moda AI Risk Taxonomy and the Executive Yuan's generative AI guidelines for agencies.
 - **一句話（繁中）**: 台灣《人工智慧基本法》（2026-01-14 總統令公布）+ 數位發展部「人工智慧風險分類框架」+ 行政院及所屬機關使用生成式 AI 參考指引。
 - **適用角色**: PM / EM / ALL
-- **來源 Sources**: [人工智慧基本法（國科會法規系統）](https://law.nstc.gov.tw/LawContent.aspx?id=GL000592)；[數發部公告：人工智慧風險分類框架](https://moda.gov.tw/press/bulletin/20086)、[數發部 AI 專區說明](https://moda.gov.tw/major-policies/ai/governance/19244)；[行政院及所屬機關(構)使用生成式AI參考指引](https://www.ey.gov.tw/Page/448DE008087A1971/40c1a925-121d-4b6b-8f40-7e9e1a5401f2) — 均為官方來源
+- **來源 Sources**: [制定人工智慧基本法（總統府公報第 7837 號）](https://www.president.gov.tw/Page/294/50131)；[數發部公告：人工智慧風險分類框架](https://moda.gov.tw/press/bulletin/20086)、[數發部 AI 專區說明](https://moda.gov.tw/major-policies/ai/governance/19244)；[行政院及所屬機關(構)使用生成式AI參考指引](https://www.ey.gov.tw/Page/448DE008087A1971/40c1a925-121d-4b6b-8f40-7e9e1a5401f2) — 均為官方來源
 - **怎麼開始用 / 範例**: 依數發部框架做「盤點應用情境 → 識別風險 → 評估風險 → 應對風險」四步驟；公部門專案直接對照院版指引 10 點（禁用 GenAI 製作機密文書、產出須人工最終判斷等）
 - **注意事項 / 陷阱**: 主管機關為國科會（非數發部），數發部負責風險分類框架與國際介接；風險分 3 大類 20 子類（含「AI 自主代理授權外行為」——agent 團隊必看）；各機關法規須於施行後 2 年內檢討修正，後續子法持續追蹤
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-08T16:04:05Z",
+  "generated_at": "2026-12-12T17:27:12Z",
   "entry_count": 447,
   "entries": [
     {
@@ -541,12 +541,12 @@
         "value-stream"
       ],
       "license": "n/a",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-13",
       "source_file": "docs/01-methodologies.md",
       "urls": [
-        "https://leansoftwaredevelopment.com/",
-        "https://theleanstartup.com/",
-        "https://www.informit.com/store/lean-software-development-an-agile-toolkit-9780321627346"
+        "https://www.informit.com/content/images/9780321150783/samplepages/0321150783.pdf",
+        "https://www.informit.com/store/lean-software-development-an-agile-toolkit-9780321150783",
+        "https://www.penguinrandomhouse.com/books/210088/the-lean-startup-by-eric-ries/"
       ]
     },
     {
@@ -737,11 +737,11 @@
         "framework"
       ],
       "license": "n/a",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-13",
       "source_file": "docs/01-methodologies.md",
       "urls": [
         "https://agilealliance.org/glossary/scrum/",
-        "https://thescrumguide.org/"
+        "https://scrumguides.org/scrum-guide.html"
       ]
     },
     {
@@ -2962,15 +2962,15 @@
         "open-weights"
       ],
       "license": "MIT",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-13",
       "source_file": "docs/03-mcp-prompts-loops.md",
       "urls": [
-        "https://api-docs.deepseek.com/prompt-examples",
+        "https://api-docs.deepseek.com/guides/json_mode/",
+        "https://api-docs.deepseek.com/guides/thinking_mode/",
         "https://docs.mistral.ai/capabilities/completion/",
         "https://github.com/QwenLM/Qwen3",
         "https://github.com/mistralai/cookbook",
-        "https://platform.deepseek.com/prompt-library",
-        "https://www.alibabacloud.com/help/en/model-studio/prompt-engineering"
+        "https://www.alibabacloud.com/help/en/model-studio/prompt-engineering-guide"
       ]
     },
     {
@@ -6904,10 +6904,10 @@
         "regulation"
       ],
       "license": "n/a",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-13",
       "source_file": "docs/05-roles.md",
       "urls": [
-        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+        "https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer"
       ]
     },
     {
@@ -9217,11 +9217,11 @@
         "eu"
       ],
       "license": "n/a",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-13",
       "source_file": "docs/06-evals-env-governance.md",
       "urls": [
-        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+        "https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer",
+        "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
       ]
     },
     {
@@ -9386,13 +9386,13 @@
         "governance"
       ],
       "license": "n/a",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-13",
       "source_file": "docs/06-evals-env-governance.md",
       "urls": [
-        "https://law.nstc.gov.tw/LawContent.aspx?id=GL000592",
         "https://moda.gov.tw/major-policies/ai/governance/19244",
         "https://moda.gov.tw/press/bulletin/20086",
-        "https://www.ey.gov.tw/Page/448DE008087A1971/40c1a925-121d-4b6b-8f40-7e9e1a5401f2"
+        "https://www.ey.gov.tw/Page/448DE008087A1971/40c1a925-121d-4b6b-8f40-7e9e1a5401f2",
+        "https://www.president.gov.tw/Page/294/50131"
       ]
     },
     {
@@ -9735,10 +9735,10 @@
         "encryption"
       ],
       "license": "MPL-2.0",
-      "last_verified": "2026-11-08",
+      "last_verified": "2026-12-13",
       "source_file": "docs/06-evals-env-governance.md",
       "urls": [
-        "https://getsops.com/",
+        "https://getsops.io/docs/",
         "https://github.com/getsops/sops"
       ]
     },
