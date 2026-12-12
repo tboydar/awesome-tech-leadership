@@ -66,6 +66,19 @@
 | 瀏覽機器可讀索引（JSON） | [catalog/index.json](catalog/index.json) |
 | 貢獻或修復失效連結 | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
+## 技術決策練習：要不要讓助理審查變更？
+
+結合[角色導覽](docs/05-roles.md)與[評估及治理](docs/06-evals-env-governance.md)，依 [Michael Nygard 的架構決策紀錄](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) 整理一次假想的試辦。
+
+| 欄位 | 範例 |
+| --- | --- |
+| 背景 | 團隊常漏寫資料遷移說明，手上有十筆已知漏項的舊變更。 |
+| 決策 | 請助理對十筆變更提出建議，合併權限留給人工審查者。 |
+| 狀態 | 提案中。主管於第十筆完成後檢查結果。 |
+| 影響 | 記錄漏報、誤報和複核所需分鐘數。回覆變快，整體審查時間仍可能增加。 |
+
+開始前先封存答案表。若日後變更合併權限，另建決策紀錄並從舊版連過去，接手的人才能回顧原先的取捨。
+
 ## 安裝與使用
 
 讀者不需要安裝任何東西：直接開啟 `docs/` 內需要的章節；若要建立自己的搜尋或工具，則可查詢 `catalog/index.json`。

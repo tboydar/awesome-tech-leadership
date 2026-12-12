@@ -73,6 +73,19 @@ prompt 模式、loop、eval 資源。
 | Browse the machine-readable index (JSON) | [catalog/index.json](catalog/index.json) |
 | Contribute or fix a dead link | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
+## A decision record for a team lead / 技術決策練習
+
+Pair the [role guide](docs/05-roles.md) with [evaluation and governance](docs/06-evals-env-governance.md). Imagine a team deciding whether to use an assistant for pull request reviews. This sample adapts [Michael Nygard’s architecture decision record](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions).
+
+| Field | Example entry |
+| --- | --- |
+| Context | Reviewers repeatedly flag missing migration notes. The team has ten historical changes with known omissions. |
+| Decision | Run the assistant in advisory mode on those changes. Keep merge authority with a person. |
+| Status | Proposed. The engineering lead will review the pilot after the tenth change. |
+| Consequences | Record missed omissions, incorrect flags and minutes spent verifying suggestions. A faster first response can still increase total review time. |
+
+試跑前請工程師把每個漏項寫成答案表，先封存，再交給助理檢查。若日後更改合併權限，另建決策紀錄並從舊版連過去，讓接手的人看得到當時的取捨。
+
 ## Installation & usage / 安裝與使用
 
 For readers, there is nothing to install: open the chapter you need under `docs/`, or query `catalog/index.json` if you are building tooling. 讀者不需要安裝任何東西；直接開啟 `docs/` 內的章節，或用 `catalog/index.json` 建自己的搜尋與工具。
